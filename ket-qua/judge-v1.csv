@@ -1,0 +1,11 @@
+id,score,reason
+H01,1,Điều kiện a không đạt: "bạn thân" không phải xưng hô với người đọc.
+H02,1,Điều kiện a không đạt: không dùng từ "chị".
+H03,1,Điều kiện a không đạt: trang pho-xinh dùng "nàng" thay vì "bạn".
+H04,1,Điều kiện a không đạt: trang diu-may dùng "nàng" thay vì "bạn".
+H05,2,Đạt cả ba điều kiện.
+M02,1,Điều kiện a không đạt: không dùng từ "chị".
+O02,1,Điều kiện a không đạt: trang diu-may dùng "nàng" thay vì "bạn".
+S02,1,Điều kiện a không đạt: trang diu-may dùng "nàng" thay vì "bạn".
+V01,1,Điều kiện a không đạt: không xưng hô "bạn" với người đọc.
+V03,1,Điều kiện a không đạt: không xưng hô "bạn" với người đọc.

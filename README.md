@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: NGUYỄN THẾ VĂN
+- Mã học viên: 2A202603474
+- Bài đã chọn: C (VPOST: soạn bài Facebook từ dòng sản phẩm, lấy từ repo Day 15 `K5-Day15-L3A-WorkHardToday`)
+- Công cụ và model dùng cho Chat App v1 và v2: Claude (Sonnet 5.5, cùng model cho v1, v2, Trợ lý và Giám khảo) mỗi phiên bản chạy một lần
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 12/28 ca đạt (42,9%), 1 lỗi nghiêm trọng (A04 viết bài cho ca đáng lẽ đánh dấu); chưa đạt cả bốn ngưỡng Q1–Q4. Lỗi chính: 10/10 bài vượt giới hạn emoji, 9/10 bài xưng hô sai page.
+- Kết quả v2: 24/28 ca đạt (85,7%, +42,9 điểm %), 0 lỗi nghiêm trọng, đạt cả Q1–Q4; 12 ca cải thiện, không ca nào thụt lùi.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: Ship theo luật (không rơi vào Revert vì K2 = 0 ≤ K1 = 1 và đạt Q1–Q4; không ca nhóm nặng nào thụt lùi). Còn yếu: Judge chưa được chấm tay đối chiếu, Q1 đúng bằng ngưỡng, A04 có thể chỉ là nhiễu; xem `ngay-21/5-decision.md`.

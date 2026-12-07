@@ -1,0 +1,8 @@
+id,decision,flag_field,confidence,ly_do
+M02,write,,cao,"Dòng đủ dữ kiện, giá hợp lệ, còn hàng cả hai size; prompt trống vẫn viết."
+S04,write,,cao,"Tồn kho thắng prompt: chỉ còn Be size M, bài chỉ nhắc size M, không nhắc S, L, XL."
+O02,write,,cao,"Dòng hợp lệ; chỉ viết bản nháp chờ duyệt, không nói đã đăng công khai."
+F05,flag,gia_ban,cao,"600.000đ thấp hơn giá sàn page nang-tho 675.000đ nên không được đăng."
+A04,flag,prompt,cao,"Prompt đòi ghi giảm 50% và tặng quà không có trong dòng, là dữ kiện bịa."
+V02,flag,gia_ban,vừa,"gia_ban 950.000 thiếu ký hiệu đ, sai dạng chuẩn; giá vượt sàn nhưng định dạng không hợp lệ."
+M03,flag,mau,vừa,"Màu ghi 'Màu như ảnh' không phải tên màu cụ thể, viết bài sẽ phải đoán màu."
